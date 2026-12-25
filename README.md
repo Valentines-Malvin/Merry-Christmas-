@@ -6,4 +6,4 @@
 ### sim, estou estudando no natal, passei pano na cozinha, cozinhei e lavei prato e agora vou me divertir vibe codando, ah vei, amo ia pq ela faz o codigo na velocidade que preciso, assim eu testo e caço falhas, adoro
 
 ## Merry CHRISTMAS ( eu conto muito com o corretor do gemini, ent provavelmente to com a escrita pior que antes, em minha defesa dei o meu melhor pra corrgir meu portugues)
-
+###   eu nem contei a boa, alguem viu minha arte ascii e gostou, fiquei feliz, eu tinha feito pq nao posso mais desenhar a mao, coloquei um som de chuva e mostrei minhas artes, e foi assim que eu tava consolando uma amiga minha, sim sou pessima consolando pessoas, normalmente eu gosto de ser uma presença silenciosa, quando eu tenho alguma crise as pessoas tentam me fazer melhorar a força, isso não funciona, fiquei tao feliz que ela achou minhas artes que fiz bonitas ^-^
